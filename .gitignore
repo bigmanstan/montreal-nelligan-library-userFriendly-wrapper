@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local debug/scratch files
+/api_response.json
+/classic_raw.html
+/myaccount_raw.html
+/reauth_raw.html
+/scratch_test.js
+/test_scrape.js
+
